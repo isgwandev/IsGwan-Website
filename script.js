@@ -45,14 +45,29 @@ if (mailingForm) {
         
         const name = document.getElementById('name').value;
         const email = document.getElementById('email').value;
+        const postcode = document.getElementById('postcode').value;
         
         // Here you would typically send this data to your backend
-        // For now, we'll just show a success message
-        showNotification('Thanks for subscribing! We\'ll keep you updated.', 'success');
+        // For now, we'll show the thank you page
+        showThankYouPage();
         
         // Clear the form
         mailingForm.reset();
     });
+}
+
+// Show thank you page
+function showThankYouPage() {
+    // Hide all sections
+    document.querySelectorAll('section').forEach(section => {
+        section.style.display = 'none';
+    });
+    
+    // Show thank you section
+    const thankYouSection = document.getElementById('thank-you');
+    if (thankYouSection) {
+        thankYouSection.style.display = 'flex';
+    }
 }
 
 // Notification system
@@ -197,14 +212,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     
     // Add logo hover effect
-    const navLogo = document.querySelector('.nav-logo-img');
-    if (navLogo) {
-        navLogo.addEventListener('mouseenter', () => {
-            navLogo.style.filter = 'brightness(0) invert(1) sepia(1) saturate(5) hue-rotate(180deg)';
+    const mainLogo = document.querySelector('.main-logo');
+    if (mainLogo) {
+        mainLogo.addEventListener('mouseenter', () => {
+            mainLogo.style.transform = 'scale(1.05)';
         });
         
-        navLogo.addEventListener('mouseleave', () => {
-            navLogo.style.filter = 'brightness(0) invert(1)';
+        mainLogo.addEventListener('mouseleave', () => {
+            mainLogo.style.transform = 'scale(1)';
         });
     }
 });
