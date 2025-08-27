@@ -31,9 +31,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 window.addEventListener('scroll', () => {
     const navbar = document.querySelector('.navbar');
     if (window.scrollY > 100) {
-        navbar.style.background = 'rgba(15, 15, 35, 0.98)';
+        navbar.style.background = 'rgba(0, 0, 0, 1)';
     } else {
-        navbar.style.background = 'rgba(15, 15, 35, 0.95)';
+        navbar.style.background = 'rgba(0, 0, 0, 1)';
     }
 });
 
@@ -141,25 +141,11 @@ document.querySelectorAll('.gig-ticket').forEach(ticket => {
     });
 });
 
-// Social media links
-document.querySelectorAll('.social-link').forEach(link => {
-    link.addEventListener('click', function(e) {
-        e.preventDefault();
-        const platform = this.querySelector('i').className.split(' ')[1].split('-')[1];
-        showNotification(`Opening ${platform}...`, 'info');
-    });
-});
+
 
 // Add some interactive effects
 document.addEventListener('DOMContentLoaded', () => {
-    // Parallax effect for hero section
-    window.addEventListener('scroll', () => {
-        const scrolled = window.pageYOffset;
-        const hero = document.querySelector('.hero');
-        if (hero) {
-            hero.style.transform = `translateY(${scrolled * 0.5}px)`;
-        }
-    });
+
     
     // Typing effect for hero title
     const heroTitle = document.querySelector('.hero-title');
