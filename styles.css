@@ -40,11 +40,15 @@ body {
     align-items: center;
 }
 
-.nav-logo h2 {
-    color: #00d4ff;
-    font-weight: 700;
-    font-size: 1.5rem;
-    letter-spacing: 2px;
+.nav-logo-img {
+    height: 40px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s ease;
+}
+
+.nav-logo-img:hover {
+    filter: brightness(0) invert(1) sepia(1) saturate(5) hue-rotate(180deg);
 }
 
 .nav-menu {
@@ -184,24 +188,18 @@ body {
     align-items: center;
 }
 
-.hero-placeholder {
-    width: 300px;
-    height: 300px;
-    background: linear-gradient(45deg, #1a1a2e, #16213e);
+.hero-main-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
     border-radius: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    border: 2px solid #00d4ff;
-    color: #00d4ff;
-    font-size: 3rem;
+    box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.hero-placeholder p {
-    font-size: 1rem;
-    margin-top: 1rem;
-    color: #b0b0b0;
+.hero-main-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 30px 60px rgba(0, 212, 255, 0.3);
 }
 
 .hero-scroll {
@@ -559,9 +557,8 @@ section {
         justify-content: center;
     }
 
-    .hero-placeholder {
-        width: 250px;
-        height: 250px;
+    .hero-main-image {
+        max-width: 300px;
     }
 
     .section-title {
@@ -596,9 +593,8 @@ section {
         font-size: 2rem;
     }
 
-    .hero-placeholder {
-        width: 200px;
-        height: 200px;
+    .hero-main-image {
+        max-width: 250px;
     }
 
     .btn {

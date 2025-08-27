@@ -195,6 +195,18 @@ document.addEventListener('DOMContentLoaded', () => {
         // Start typing effect after a short delay
         setTimeout(typeWriter, 500);
     }
+    
+    // Add logo hover effect
+    const navLogo = document.querySelector('.nav-logo-img');
+    if (navLogo) {
+        navLogo.addEventListener('mouseenter', () => {
+            navLogo.style.filter = 'brightness(0) invert(1) sepia(1) saturate(5) hue-rotate(180deg)';
+        });
+        
+        navLogo.addEventListener('mouseleave', () => {
+            navLogo.style.filter = 'brightness(0) invert(1)';
+        });
+    }
 });
 
 // Form validation
