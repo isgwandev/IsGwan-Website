@@ -36,7 +36,7 @@ body::before {
 .logo-section {
     text-align: center;
     padding: 2rem 0;
-    background: rgba(0, 0, 0, 0.8);
+    background: rgba(0, 0, 0, 0.9);
     backdrop-filter: blur(10px);
 }
 
@@ -150,15 +150,12 @@ body::before {
     font-size: 4rem;
     font-weight: 700;
     margin-bottom: 1rem;
-    background: linear-gradient(45deg, #00d4ff, #ff6b6b);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: #ffffff;
 }
 
 .hero-subtitle {
     font-size: 1.5rem;
-    color: #00d4ff;
+    color: #ffffcc;
     margin-bottom: 1rem;
     font-weight: 500;
 }
@@ -218,7 +215,7 @@ body::before {
 
 .hero-description {
     font-size: 1.2rem;
-    color: #ffffff;
+    color: #ffffcc;
     margin-bottom: 2rem;
     line-height: 1.8;
     max-width: 600px;
@@ -428,102 +425,61 @@ section {
     color: white;
 }
 
-/* Mailing List Section */
-.mailing-list {
-    background: rgba(0, 0, 0, 0.8);
-    backdrop-filter: blur(10px);
-    padding: 100px 0;
-}
-
-.mailing-content {
-    text-align: center;
-    max-width: 600px;
-    margin: 0 auto;
-}
-
-.mailing-content h2 {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-    color: #ffffff;
+/* Hero Mailing List */
+.hero-mailing-list {
+    margin-top: 2rem;
     text-align: center;
 }
 
-.mailing-content p {
-    color: #ffffff;
-    margin-bottom: 3rem;
-    font-size: 1.3rem;
-    text-align: center;
-    line-height: 1.6;
-}
-
-.mailing-form {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
+/* EmailOctopus Form Styling */
+.hero-mailing-list .eocampaign-form {
     max-width: 400px;
     margin: 0 auto;
 }
 
-.form-group {
-    position: relative;
-}
-
-.form-group input {
+.hero-mailing-list .eocampaign-form input[type="email"] {
     width: 100%;
     padding: 15px 20px;
-    border: 2px solid rgba(0, 212, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.3);
     border-radius: 50px;
-    background: rgba(15, 15, 35, 0.8);
+    background: rgba(0, 0, 0, 0.8);
     color: white;
     font-size: 1rem;
     transition: all 0.3s ease;
+    margin-bottom: 1rem;
 }
 
-.form-group input:focus {
+.hero-mailing-list .eocampaign-form input[type="email"]:focus {
     outline: none;
-    border-color: #00d4ff;
-    box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+    border-color: #ffffcc;
+    box-shadow: 0 0 20px rgba(255, 255, 204, 0.2);
 }
 
-.form-group input::placeholder {
+.hero-mailing-list .eocampaign-form input[type="email"]::placeholder {
     color: #b0b0b0;
 }
 
-/* Thank You Section */
-.thank-you {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(0, 0, 0, 0.8);
-    backdrop-filter: blur(10px);
+.hero-mailing-list .eocampaign-form button {
+    background: #ffffcc;
+    color: #000000;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
-.thank-you-content {
-    text-align: center;
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 2rem;
-}
-
-.thank-you-content h2 {
-    font-size: 3.5rem;
-    margin-bottom: 2rem;
-    color: #00d4ff;
-}
-
-.thank-you-content p {
-    font-size: 1.3rem;
-    color: #ffffff;
-    margin-bottom: 3rem;
-    line-height: 1.6;
+.hero-mailing-list .eocampaign-form button:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
 }
 
 /* Footer */
 .footer {
-    background: rgba(15, 15, 35, 0.95);
+    background: rgba(0, 0, 0, 0.9);
     padding: 3rem 0 1rem;
-    border-top: 1px solid rgba(0, 212, 255, 0.2);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .footer-content {
@@ -534,7 +490,7 @@ section {
 }
 
 .footer-section h3, .footer-section h4 {
-    color: #00d4ff;
+    color: #ffffff;
     margin-bottom: 1rem;
 }
 
@@ -573,7 +529,7 @@ section {
 .footer-bottom {
     text-align: center;
     padding-top: 2rem;
-    border-top: 1px solid rgba(0, 212, 255, 0.2);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
     color: #b0b0b0;
 }
 
@@ -617,20 +573,8 @@ section {
         align-items: center;
     }
 
-    .mailing-content h2 {
-        font-size: 2rem;
-    }
-
-    .mailing-content p {
-        font-size: 1.1rem;
-    }
-
-    .thank-you-content h2 {
-        font-size: 2.5rem;
-    }
-
-    .thank-you-content p {
-        font-size: 1.1rem;
+    .hero-mailing-list .eocampaign-form {
+        max-width: 300px;
     }
 
     .footer-content {
@@ -661,19 +605,7 @@ section {
         font-size: 0.9rem;
     }
 
-    .mailing-content h2 {
-        font-size: 1.8rem;
-    }
-
-    .mailing-content p {
-        font-size: 1rem;
-    }
-
-    .thank-you-content h2 {
-        font-size: 2rem;
-    }
-
-    .thank-you-content p {
-        font-size: 1rem;
+    .hero-mailing-list .eocampaign-form {
+        max-width: 250px;
     }
 }

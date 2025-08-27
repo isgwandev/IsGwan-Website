@@ -37,38 +37,7 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// Mailing list form handling
-const mailingForm = document.getElementById('mailingForm');
-if (mailingForm) {
-    mailingForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        const name = document.getElementById('name').value;
-        const email = document.getElementById('email').value;
-        const postcode = document.getElementById('postcode').value;
-        
-        // Here you would typically send this data to your backend
-        // For now, we'll show the thank you page
-        showThankYouPage();
-        
-        // Clear the form
-        mailingForm.reset();
-    });
-}
-
-// Show thank you page
-function showThankYouPage() {
-    // Hide all sections
-    document.querySelectorAll('section').forEach(section => {
-        section.style.display = 'none';
-    });
-    
-    // Show thank you section
-    const thankYouSection = document.getElementById('thank-you');
-    if (thankYouSection) {
-        thankYouSection.style.display = 'flex';
-    }
-}
+// EmailOctopus form is handled automatically by their script
 
 // Notification system
 function showNotification(message, type = 'info') {
@@ -224,37 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Form validation
-function validateEmail(email) {
-    const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    return re.test(email);
-}
 
-function validateName(name) {
-    return name.trim().length >= 2;
-}
-
-// Enhanced form handling with validation
-if (mailingForm) {
-    const nameInput = document.getElementById('name');
-    const emailInput = document.getElementById('email');
-    
-    nameInput.addEventListener('blur', () => {
-        if (!validateName(nameInput.value)) {
-            nameInput.style.borderColor = '#ff6b6b';
-        } else {
-            nameInput.style.borderColor = '#00d4ff';
-        }
-    });
-    
-    emailInput.addEventListener('blur', () => {
-        if (!validateEmail(emailInput.value)) {
-            emailInput.style.borderColor = '#ff6b6b';
-        } else {
-            emailInput.style.borderColor = '#00d4ff';
-        }
-    });
-}
 
 // Add loading animation for buttons
 document.querySelectorAll('.btn').forEach(button => {
